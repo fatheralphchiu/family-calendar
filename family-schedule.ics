@@ -14,50 +14,50 @@ TZNAME:HKT
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hangout-matthew-2026@chiu-family
-DTSTAMP:20261224T020314Z
+UID:hangout-matthew-1223@chiu-family
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261223T184500
 DTEND;TZID=Asia/Hong_Kong:20261223T220000
 SUMMARY:Hangout with Matthew
-DESCRIPTION:Members: Caius (subject to change)
+DESCRIPTION:Members: Caius | 時間或會更改 subject to change
 END:VEVENT
 BEGIN:VEVENT
-UID:kbc-concert-2026@chiu-family
-DTSTAMP:20261224T020314Z
+UID:kbc-concert-1223@chiu-family
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261223T200000
 DTEND;TZID=Asia/Hong_Kong:20261223T220000
 SUMMARY:聖誕音樂會崇拜 (Christmas music concert worship)
 LOCATION:九龍城浸信會 (Kowloon City Baptist Church)
-DESCRIPTION:Members: PrettyMom (end time TBD)
+DESCRIPTION:Members: PrettyMom | end time TBD
 END:VEVENT
 BEGIN:VEVENT
-UID:yanfook-carol-2026@chiu-family
-DTSTAMP:20261224T020314Z
+UID:yanfook-carol-1224@chiu-family
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261224T160000
 DTEND;TZID=Asia/Hong_Kong:20261224T180000
 SUMMARY:恩福報佳音 (Yan Fook Christmas caroling)
-DESCRIPTION:Members: Caius
+DESCRIPTION:Members: Caius only
 END:VEVENT
 BEGIN:VEVENT
-UID:stluke-christmas-liturgy-2026@chiu-family
-DTSTAMP:20261224T020314Z
+UID:stluke-christmas-liturgy-1224@chiu-family
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261224T190000
 DTEND;TZID=Asia/Hong_Kong:20261224T210000
 SUMMARY:Christmas Liturgy (St Luke Orthodox Cathedral)
-DESCRIPTION:Members: Caius
+DESCRIPTION:Members: Caius | end TBD
 END:VEVENT
 BEGIN:VEVENT
-UID:christmas-dinner-2026@chiu-family
-DTSTAMP:20261224T020314Z
+UID:christmas-dinner-1225@chiu-family
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261225T183000
 DTEND;TZID=Asia/Hong_Kong:20261225T200000
 SUMMARY:聖誕飯 (Christmas dinner)
 LOCATION:太子泰聚 (Prince Edward)
-DESCRIPTION:Members: Ralph, PrettyMom, Percy, Caius + 公公婆婆 (maternal grandparents)
+DESCRIPTION:Members: all of us + 公公婆婆 (Ralph, PrettyMom, Percy, Caius + maternal grandparents)
 END:VEVENT
 BEGIN:VEVENT
 UID:spkc-hangout-1226@chiu-family
-DTSTAMP:20261224T020314Z
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261226T150000
 DTEND;TZID=Asia/Hong_Kong:20261226T210000
 SUMMARY:Hangout with SPKC
@@ -65,43 +65,43 @@ DESCRIPTION:Members: Caius
 END:VEVENT
 BEGIN:VEVENT
 UID:family-gathering-1227@chiu-family
-DTSTAMP:20261224T020314Z
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261227T130000
 DTEND;TZID=Asia/Hong_Kong:20261227T150000
-SUMMARY:家庭聚會 (Family gathering)
-LOCATION:海天花園酒家 (Hoi Tin Garden Restaurant) OP Mall 荃灣 (near-window)
-DESCRIPTION:Members: 10 people (Ralph, PrettyMom, Percy, Caius + 6 guests)
+SUMMARY:家庭聚會 (family gathering)
+LOCATION:海天花園酒家 (Hoi Tin Garden Restaurant) 荃灣海之戀商場
+DESCRIPTION:Members: 10人 (all 4 family + 6 guests) | 近窗 near-window
 END:VEVENT
 BEGIN:VEVENT
 UID:hangout-matthew-1228@chiu-family
-DTSTAMP:20261224T020314Z
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20261228T120000
 DTEND;TZID=Asia/Hong_Kong:20261228T210000
-SUMMARY:Hangout with Matthew (lunch to after dinner)
-DESCRIPTION:Members: Caius
+SUMMARY:Hangout with Matthew
+DESCRIPTION:Members: Caius | 午飯→晚飯後, 時間約略
 END:VEVENT
 BEGIN:VEVENT
 UID:wong-trip-2027@chiu-family
-DTSTAMP:20261224T020314Z
+DTSTAMP:20261224T020752Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Wong's family trip to China
-DESCRIPTION:Members: Ralph, PrettyMom, Percy, Caius
+DESCRIPTION:Members: all of us (Ralph, PrettyMom, Percy, Caius)
 END:VEVENT
 BEGIN:VEVENT
 UID:japan-trip-2027@chiu-family
-DTSTAMP:20261224T020314Z
+DTSTAMP:20261224T020752Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270115
-SUMMARY:Family trip to Japan
-DESCRIPTION:Members: Ralph, PrettyMom, Percy, Caius
+SUMMARY:Our family trip to Japan
+DESCRIPTION:Members: all of us (Ralph, PrettyMom, Percy, Caius)
 END:VEVENT
 BEGIN:VEVENT
-UID:jack-pastor-2027@chiu-family
-DTSTAMP:20261224T020314Z
+UID:jack-pastor-0118@chiu-family
+DTSTAMP:20261224T020752Z
 DTSTART;TZID=Asia/Hong_Kong:20270118T110000
 DTEND;TZID=Asia/Hong_Kong:20270118T150000
 SUMMARY:與Jack牧師一家敘舊 (catch-up with Pastor Jack's family)
-DESCRIPTION:Members: PrettyMom
+DESCRIPTION:Members: PrettyMom only
 END:VEVENT
 END:VCALENDAR
